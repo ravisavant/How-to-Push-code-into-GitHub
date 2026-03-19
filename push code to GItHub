@@ -1,0 +1,100 @@
+Here’s a clean, simple note you can keep and reuse anytime 👇
+
+---
+
+# 📝 How to Push Code to Git (Using Eclipse)
+
+## 🔧 Prerequisites
+
+* Install Git
+* Have a repository created in GitHub
+* Use Eclipse IDE
+
+---
+
+## ✅ Step 1: Create Repository in GitHub
+
+1. Go to GitHub
+2. Click **New Repository**
+3. Give a name
+4. Click **Create Repository**
+5. Copy the repository URL
+
+---
+
+## ✅ Step 2: Share Project to Git (Eclipse)
+
+1. Right-click project
+2. **Team → Share Project**
+3. Select **Git → Next**
+4. Click **Create Repository → Finish**
+
+---
+
+## ✅ Step 3: Add Files to Git
+
+1. Right-click project
+2. **Team → Add to Index**
+
+👉 This moves files to staging
+
+---
+
+## ✅ Step 4: Commit Code
+
+1. Right-click project
+2. **Team → Commit**
+3. Add message (example: `Initial commit`)
+4. Click **Commit**
+
+👉 This saves code locally
+
+---
+
+## ✅ Step 5: Push to GitHub
+
+1. Right-click project
+2. **Team → Remote → Push**
+3. Click **Add Remote**
+
+   * Name: `origin`
+   * Paste GitHub URL
+4. Select branch (`main`/`master`)
+5. Click **Finish**
+
+---
+
+## 🔐 Authentication
+
+* Username → GitHub username
+* Password → **Personal Access Token (PAT)**
+
+---
+
+## 🔁 Daily Workflow (Important)
+
+Whenever you make changes:
+
+1. **Add to Index**
+2. **Commit**
+3. **Push**
+
+👉 Simple: **Add → Commit → Push**
+
+---
+
+## 💡 Extra Tip
+
+Add `.gitignore` file to avoid pushing:
+
+* `target/`
+* `logs/`
+* `.classpath`
+* `.project`
+
+---
+
+If you want next, I can give you:
+
+* Ready-made `.gitignore` for your automation project
+* Or command line version (very useful for interviews) 🚀
